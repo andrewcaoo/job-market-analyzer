@@ -1,0 +1,4394 @@
+{
+  "4350364210": {
+    "skills": [
+      "Java",
+      "Scala",
+      "Python",
+      "SQL",
+      "Spark",
+      "Flink"
+    ],
+    "salary_min": 380000,
+    "salary_max": 610000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4388128001": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "BigQuery",
+      "Databricks",
+      "Dagster",
+      "Airflow",
+      "Kafka",
+      "Kinesis",
+      "Event Hubs",
+      "Apache Beam",
+      "Flink",
+      "Spark Streaming",
+      "Kubernetes",
+      "ArgoCD",
+      "Helm",
+      "Istio",
+      "Terraform"
+    ],
+    "salary_min": 118000,
+    "salary_max": 148000,
+    "currency": "USD",
+    "yoe_min": 3
+  },
+  "4402815623": {
+    "skills": [
+      "SQL",
+      "Python",
+      "dbt",
+      "Airflow",
+      "Terraform",
+      "Snowflake",
+      "BigQuery",
+      "Redshift",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Segment",
+      "Amplitude"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 1
+  },
+  "4363911015": {
+    "skills": [
+      "Terraform",
+      "Bicep",
+      "Kafka",
+      "Azure Event Hubs",
+      "Azure",
+      "ClickHouse",
+      "CI/CD",
+      "EDI"
+    ],
+    "salary_min": 105000,
+    "salary_max": 115000,
+    "currency": "USD",
+    "yoe_min": 5
+  },
+  "4405558534": {
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "GCP",
+      "dbt",
+      "Airflow",
+      "Airbyte",
+      "Redshift",
+      "BigQuery",
+      "Spark",
+      "TensorFlow",
+      "PyTorch",
+      "scikit-learn"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4402451913": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4410778613": {
+    "skills": [
+      "SQL Server",
+      "SQL",
+      "Microsoft Azure",
+      "Power BI"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405566697": {
+    "skills": [
+      "Amazon Redshift",
+      "SQL Server",
+      "PostgreSQL",
+      "MySQL",
+      "AWS Glue",
+      "Kinesis",
+      "S3",
+      "ETL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4399548757": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4385325789": {
+    "skills": [
+      "SQL",
+      "PL/SQL",
+      "Zuora",
+      "Oracle",
+      "MySQL",
+      "MS SQL Server",
+      "Snowflake",
+      "JavaScript",
+      "HTML",
+      "XHTML",
+      "Freemarker",
+      "Liquid",
+      "DevOps"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 6
+  },
+  "4407891473": {
+    "skills": [],
+    "salary_min": 115000,
+    "salary_max": 135000,
+    "currency": "USD",
+    "yoe_min": 3
+  },
+  "4401499897": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4406537121": {
+    "skills": [
+      "Python",
+      "SQL",
+      "NoSQL",
+      "Airflow",
+      "DBT",
+      "Azure",
+      "Git",
+      "Terraform",
+      "ETL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4385543327": {
+    "skills": [
+      "Fivetran",
+      "GCP",
+      "Snowflake",
+      "dbt",
+      "Hex"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4408052569": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Apache Airflow",
+      "SSIS",
+      "Amazon S3",
+      "AWS Glue",
+      "Trino",
+      "Starburst",
+      "Apache Iceberg",
+      "Parquet",
+      "JSON",
+      "XML",
+      "Microsoft SQL Server"
+    ],
+    "salary_min": 70000,
+    "salary_max": 95000,
+    "currency": "USD",
+    "yoe_min": 1
+  },
+  "4384588686": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Airflow",
+      "dbt",
+      "AWS",
+      "Tableau",
+      "Power BI",
+      "Workday"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4407420051": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Bash",
+      "Apache Superset",
+      "Azure"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406536597": {
+    "skills": [
+      "Databricks",
+      "Azure",
+      "SQL",
+      "Python"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": "USD",
+    "yoe_min": 4
+  },
+  "4400128768": {
+    "skills": [
+      "SQL",
+      "Linux",
+      "DevOps",
+      "CI/CD",
+      "Cloud",
+      "Java",
+      "Python",
+      "Scala",
+      "Node.js",
+      "AWS",
+      "Microsoft"
+    ],
+    "salary_min": 63000,
+    "salary_max": 75000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4407850736": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4398118574": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "dbt",
+      "Git"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4408656391": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "salary_min": 80000,
+    "salary_max": 150000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4335446048": {
+    "skills": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Hugging Face Transformers",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4407454633": {
+    "skills": [
+      "Python",
+      "Django",
+      "Kubernetes",
+      "PostgreSQL",
+      "dbt",
+      "Redshift",
+      "AWS"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4406466391": {
+    "skills": [
+      "Microsoft Fabric",
+      "Azure Synapse Analytics",
+      "Databricks",
+      "Power BI",
+      "ADF",
+      "DAX"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4407891071": {
+    "skills": [
+      "Python",
+      "T-SQL",
+      "SQL",
+      "SQL Server",
+      "Azure SQL DB",
+      "Redshift",
+      "Fabric",
+      "MS Fabric",
+      "Azure Data Factory",
+      "Azure Data Lake Storage",
+      "Azure Key Vault",
+      "Azure Container Apps",
+      "Azure Container Registry",
+      "Docker",
+      "S3",
+      "Git",
+      "GitHub",
+      "Power BI",
+      "Tableau",
+      "dbt"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4400021772": {
+    "skills": [
+      "SQL",
+      "dbt",
+      "Redshift",
+      "Snowflake",
+      "BigQuery"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4404644679": {
+    "skills": [
+      "Microsoft Fabric",
+      "Python",
+      "PySpark",
+      "SQL",
+      "Data Pipelines",
+      "Dataflows Gen2",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406510446": {
+    "skills": [
+      "Spark",
+      "Scala",
+      "Java",
+      "Shell",
+      "Python",
+      "ElasticSearch",
+      "SQL",
+      "Databricks",
+      "Azure",
+      "Data Factory",
+      "PowerBi",
+      "MS Fabric",
+      "Snowflake",
+      "Kimball"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "3970356046": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4392400522": {
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4120822741": {
+    "skills": [
+      "SQL",
+      "Python",
+      "C++",
+      "C#",
+      "Scala"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4408643467": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "salary_min": 80000,
+    "salary_max": 150000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4407881440": {
+    "skills": [
+      "Python",
+      "Node.js",
+      "Spark",
+      "PySpark",
+      "Hadoop",
+      "HDFS",
+      "HBase",
+      "Airflow",
+      "Dagster",
+      "NiFi",
+      "OpenSearch",
+      "MongoDB",
+      "Kubernetes",
+      "Linux"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": "GBP",
+    "yoe_min": 2
+  },
+  "4410507470": {
+    "skills": [
+      "Databricks",
+      "Delta Live Tables",
+      "PySpark",
+      "Spark SQL",
+      "Delta Lake",
+      "Apache Airflow",
+      "Airbyte",
+      "SQL",
+      "dbt",
+      "AWS",
+      "S3",
+      "Lambda",
+      "IAM",
+      "EC2",
+      "Docker",
+      "Kubernetes",
+      "EKS",
+      "Python",
+      "ETL",
+      "ELT",
+      "Terraform",
+      "Great Expectations",
+      "Soda",
+      "GitHub Actions"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 4
+  },
+  "4377471297": {
+    "skills": [
+      "Python",
+      "Node.js",
+      "SQL",
+      "Spark",
+      "PySpark",
+      "Hadoop",
+      "HDFS",
+      "HBase",
+      "Airflow",
+      "Dagster",
+      "NiFi",
+      "OpenSearch",
+      "MongoDB",
+      "Kubernetes",
+      "Linux"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4408006872": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Spark"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4386734881": {
+    "skills": [
+      "Microsoft Fabric",
+      "Power BI",
+      "Azure Data Factory",
+      "Synapse",
+      "SQL",
+      "DAX",
+      "Power Query M",
+      "ETL",
+      "ELT",
+      "Microsoft Business Central"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4410551887": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Java",
+      "Scala",
+      "Apache Airflow",
+      "Kafka",
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "Snowflake",
+      "Redshift",
+      "BigQuery",
+      "Hadoop",
+      "Spark",
+      "Docker",
+      "Kubernetes"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405261665": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4377463363": {
+    "skills": [
+      "Python",
+      "Node.js",
+      "SQL",
+      "Spark",
+      "PySpark",
+      "Hadoop",
+      "HDFS",
+      "HBase",
+      "Airflow",
+      "Dagster",
+      "NiFi",
+      "OpenSearch",
+      "MongoDB",
+      "Kubernetes",
+      "Linux"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4408640445": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "salary_min": 80000,
+    "salary_max": 150000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4405372699": {
+    "skills": [
+      "Microsoft Fabric",
+      "Power BI",
+      "Python",
+      "PySpark",
+      "Azure Data Factory",
+      "Azure Synapse",
+      "DAX",
+      "Delta Lake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4407131764": {
+    "skills": [
+      "Python",
+      "Java",
+      "SQL",
+      "Snowflake",
+      "Azure",
+      "ADO YAML Pipelines",
+      "GitHub Actions",
+      "ELT",
+      "ETL",
+      "APIs"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4408906339": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Java",
+      "Git"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 1
+  },
+  "4402760008": {
+    "skills": [
+      "Palantir Foundry",
+      "Python",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP"
+    ],
+    "salary_min": 120000,
+    "salary_max": 180000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4385498121": {
+    "skills": [
+      "Azure Data Factory",
+      "ADLS Gen2",
+      "Synapse Analytics",
+      "Azure SQL",
+      "Python",
+      "SQL",
+      "Databricks",
+      "MLflow"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406526046": {
+    "skills": [
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4171831537": {
+    "skills": [
+      "Azure Databricks",
+      "PySpark",
+      "SQL",
+      "Python",
+      "Azure Data Factory",
+      "Azure Data Lake",
+      "Azure SQL DW",
+      "Azure SQL",
+      "PowerBI"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4408662382": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "salary_min": 80000,
+    "salary_max": 150000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4371272451": {
+    "skills": [],
+    "salary_min": 140000,
+    "salary_max": 180000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4346658900": {
+    "skills": [
+      "Python",
+      "AWS",
+      "GCP",
+      "video processing",
+      "audio processing",
+      "embeddings",
+      "LLM",
+      "AI agents"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4321416431": {
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4400257273": {
+    "skills": [
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4380958210": {
+    "skills": [
+      "SQL",
+      "NoSQL",
+      "Apache Spark",
+      "Hadoop",
+      "Python",
+      "Java",
+      "Scala",
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "Redshift",
+      "BigQuery",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4402491226": {
+    "skills": [
+      "Python",
+      "PySpark",
+      "Spark",
+      "Delta Lake",
+      "Databricks",
+      "Redshift",
+      "Snowflake",
+      "dbt",
+      "Statsig"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 6
+  },
+  "4398965902": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Azure Synapse",
+      "Snowflake",
+      "BigQuery",
+      "Databricks",
+      "Microsoft Fabric",
+      "PowerBI",
+      "Powershell",
+      "Git",
+      "Apache Airflow",
+      "Prefect",
+      "Azure Data Factory",
+      "ETL"
+    ],
+    "salary_min": 105000,
+    "salary_max": 140000,
+    "currency": "USD",
+    "yoe_min": 1
+  },
+  "4408933389": {
+    "skills": [
+      "Python",
+      "PySpark",
+      "Spark",
+      "Snowflake",
+      "Databricks",
+      "Terraform",
+      "CI/CD",
+      "DevOps",
+      "Oracle APEX",
+      "PL/SQL",
+      "Oracle Database",
+      "OCI"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4334630903": {
+    "skills": [
+      "Redshift",
+      "Snowflake",
+      "SQL",
+      "Apache Airflow",
+      "AWS Glue",
+      "Terraform",
+      "CloudFormation",
+      "Python",
+      "Scala",
+      "Java"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4402950201": {
+    "skills": [
+      "SQL",
+      "Azure",
+      "AWS",
+      "Snowflake",
+      "Databricks",
+      "ETL",
+      "ELT",
+      "Power BI",
+      "CI/CD"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4400576606": {
+    "skills": [
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405685239": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Databricks"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 1
+  },
+  "4385828168": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Git",
+      "Databricks",
+      "GCP",
+      "AWS",
+      "Azure",
+      "MongoDB",
+      "Elasticsearch",
+      "Airflow",
+      "Hadoop",
+      "Docker",
+      "Druid",
+      "Kafka",
+      "Apache Spark",
+      "Google BigQuery",
+      "GCP Dataflow",
+      "Cloud Functions",
+      "Pub/Sub",
+      "Cloud Composer"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4392926800": {
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406585713": {
+    "skills": [
+      "Python",
+      "PySpark",
+      "Spark",
+      "Snowflake",
+      "Databricks",
+      "Terraform"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4407181135": {
+    "skills": [
+      "Snowflake",
+      "dbt",
+      "SQL",
+      "Python",
+      "Airflow",
+      "Dagster",
+      "Power BI",
+      "Tableau",
+      "Looker",
+      "CI/CD"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405969316": {
+    "skills": [
+      "Kafka",
+      "Kinesis",
+      "CI/CD",
+      "Power BI",
+      "Tableau",
+      "Looker"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4393075360": {
+    "skills": [
+      "SQL",
+      "Python",
+      "MongoDB",
+      "Elasticsearch",
+      "AWS",
+      "Linux",
+      "Apache Airflow"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4321426730": {
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4404426309": {
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Glue",
+      "S3",
+      "Athena",
+      "Lambda",
+      "Step Functions",
+      "Snowflake",
+      "Kafka",
+      "Kinesis",
+      "Airflow",
+      "Terraform",
+      "CI/CD",
+      "DataHub",
+      "Atlan"
+    ],
+    "salary_min": 215000,
+    "salary_max": 300000,
+    "currency": "USD",
+    "yoe_min": 6
+  },
+  "4405855893": {
+    "skills": [
+      "Python",
+      "Java",
+      "Scala",
+      "SQL",
+      "NoSQL",
+      "Apache Spark",
+      "Hadoop",
+      "Kafka",
+      "Airflow",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Docker",
+      "CI/CD",
+      "Snowflake",
+      "Databricks"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 0
+  },
+  "4358456295": {
+    "skills": [
+      "Python",
+      "pandas",
+      "PySpark",
+      "Databricks",
+      "Spark",
+      "AWS",
+      "S3",
+      "SQL",
+      "NoSQL",
+      "GeoJSON",
+      "Shapefiles",
+      "PostGIS",
+      "Prefect",
+      "Docker",
+      "Kubernetes"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4406676605": {
+    "skills": [
+      "Microsoft Fabric",
+      "Python",
+      "PySpark",
+      "SQL",
+      "ETL",
+      "ELT",
+      "Dataflows Gen2",
+      "Fabric Data Pipelines",
+      "Fabric Notebooks",
+      "Lakehouse",
+      "Warehouse"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4397616685": {
+    "skills": [
+      "Azure",
+      "Medallion",
+      "Lakehouse",
+      "Microsoft Purview",
+      "Power BI",
+      "SQL"
+    ],
+    "salary_min": 103500,
+    "salary_max": 143500,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4408952620": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Airflow",
+      "Azure Data Factory",
+      "AWS Glue",
+      "Snowflake",
+      "Synapse",
+      "BigQuery",
+      "Redshift",
+      "Great Expectations",
+      "Monte Carlo",
+      "S3",
+      "ADLS",
+      "GCS",
+      "Parquet",
+      "ORC",
+      "Avro",
+      "Kafka",
+      "Kinesis",
+      "Event Hubs",
+      "Spark Structured Streaming",
+      "dbt",
+      "Databricks",
+      "Purview",
+      "Unity Catalog",
+      "Collibra"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 4
+  },
+  "4148834197": {
+    "skills": [
+      "Go",
+      "Gin",
+      "Gonic",
+      "Spark",
+      "Scala",
+      "Kafka",
+      "Hive",
+      "Sqoop",
+      "Hadoop",
+      "Python",
+      "Horton Works"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4410594570": {
+    "skills": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "dbt",
+      "Redshift",
+      "BigQuery",
+      "Snowflake",
+      "Databricks",
+      "Airflow",
+      "Kafka",
+      "HL7",
+      "FHIR",
+      "Terraform",
+      "CloudFormation",
+      "CDK",
+      "Pulumi",
+      "pgvector",
+      "Pinecone"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4398949223": {
+    "skills": [
+      "SQL",
+      "Snowflake",
+      "dbt",
+      "Python",
+      "Java",
+      "Git",
+      "CI/CD",
+      "Airflow",
+      "Prefect",
+      "Dagster",
+      "Looker"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4408408870": {
+    "skills": [
+      "Data Engineering",
+      "Data Warehousing",
+      "Cloud Computing",
+      "DevOps",
+      "Machine Learning",
+      "AI"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4407033742": {
+    "skills": [
+      "Python",
+      "PySpark",
+      "Spark",
+      "Snowflake",
+      "Databricks",
+      "CI/CD",
+      "DevOps",
+      "Terraform"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4370745052": {
+    "skills": [
+      "Apache Spark",
+      "PySpark",
+      "Python",
+      "SQL",
+      "AWS",
+      "EMR",
+      "Athena",
+      "S3",
+      "RDS",
+      "Delta Lake",
+      "Apache Iceberg"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4406972089": {
+    "skills": [
+      "SQL",
+      "Python",
+      "GCP",
+      "BigQuery",
+      "Cloud Storage",
+      "Dataflow",
+      "AWS",
+      "S3",
+      "Redshift",
+      "Glue",
+      "Lambda",
+      "Airflow",
+      "Looker Studio",
+      "Tableau",
+      "Power BI",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4403242284": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Bash",
+      "Azure",
+      "Apache Superset",
+      "PowerShell",
+      "Azure CLI"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4332205951": {
+    "skills": [
+      "SQL",
+      "dbt",
+      "Python",
+      "Snowflake",
+      "BigQuery",
+      "Redshift",
+      "Git",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Airflow",
+      "SSIS",
+      "OpenFlow",
+      "Snowflake Cortex",
+      "CI/CD"
+    ],
+    "salary_min": 100940,
+    "salary_max": 126175,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4402478835": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "ETL"
+    ],
+    "salary_min": 92000,
+    "salary_max": 109000,
+    "currency": "USD",
+    "yoe_min": 5
+  },
+  "4323397781": {
+    "skills": [
+      "SQL",
+      "Python"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4384089963": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406965255": {
+    "skills": [
+      "SQL",
+      "Python",
+      "GCP",
+      "BigQuery",
+      "Cloud Storage",
+      "Dataflow",
+      "AWS",
+      "S3",
+      "Redshift",
+      "Glue",
+      "Lambda",
+      "Airflow",
+      "Looker Studio",
+      "Tableau",
+      "Power BI",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4385112950": {
+    "skills": [
+      "Python",
+      "R",
+      "SQL",
+      "SAS",
+      "PostgreSQL",
+      "Git",
+      "Tableau",
+      "PowerBI",
+      "Shell"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4385120654": {
+    "skills": [
+      "Python",
+      "R",
+      "SQL",
+      "SAS",
+      "PostgreSQL",
+      "Git",
+      "Tableau",
+      "PowerBI",
+      "Shell"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4385126551": {
+    "skills": [
+      "Python",
+      "R",
+      "SQL",
+      "SAS",
+      "PostgreSQL",
+      "Git",
+      "Tableau",
+      "PowerBI",
+      "Shell"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4385128343": {
+    "skills": [
+      "Python",
+      "R",
+      "SQL",
+      "SAS",
+      "PostgreSQL",
+      "Git",
+      "Tableau",
+      "PowerBI",
+      "Shell"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4402478830": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "ETL"
+    ],
+    "salary_min": 92000,
+    "salary_max": 109000,
+    "currency": "USD",
+    "yoe_min": 5
+  },
+  "4385113956": {
+    "skills": [
+      "Python",
+      "R",
+      "SQL",
+      "SAS",
+      "PostgreSQL",
+      "Git",
+      "Tableau",
+      "PowerBI",
+      "Shell"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4368791114": {
+    "skills": [
+      "SQL",
+      "dbt",
+      "Redshift",
+      "Snowflake",
+      "BigQuery"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4408658380": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "salary_min": 80000,
+    "salary_max": 150000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4403773375": {
+    "skills": [
+      "Python",
+      "SQL",
+      "NoSQL",
+      "Docker",
+      "AWS",
+      "GCP",
+      "Airflow",
+      "Prefect",
+      "Selenium",
+      "Playwright"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4407465910": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Snowflake",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Airflow",
+      "APIs"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4409389209": {
+    "skills": [
+      "MSSQL",
+      "Postgres",
+      "MongoDB",
+      "Fabric",
+      "Databricks"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4410720545": {
+    "skills": [
+      "Python",
+      "Scala",
+      "Java",
+      "SQL",
+      "Apache Spark",
+      "Apache Flink",
+      "Kafka",
+      "Kinesis",
+      "Pulsar",
+      "Databricks",
+      "Snowflake",
+      "Amazon Redshift"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4402697323": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau",
+      "Sigma",
+      "Power BI",
+      "Databricks",
+      "Apache Spark",
+      "Apache Airflow",
+      "dbt",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Snowflake",
+      "BigQuery",
+      "Redshift"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4406957362": {
+    "skills": [
+      "SQL",
+      "Python",
+      "GCP",
+      "BigQuery",
+      "Cloud Storage",
+      "Dataflow",
+      "AWS",
+      "S3",
+      "Redshift",
+      "Glue",
+      "Lambda",
+      "Airflow",
+      "Looker Studio",
+      "Tableau",
+      "Power BI",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4406162012": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4404300660": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Google BigQuery",
+      "Apache Airflow",
+      "Apache Spark",
+      "PySpark",
+      "Kafka"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 4
+  },
+  "4395051737": {
+    "skills": [
+      "Azure Databricks",
+      "PySpark",
+      "Spark SQL",
+      "Delta Lake",
+      "SQL Server",
+      "Azure Data Factory",
+      "SQL",
+      "Power BI",
+      "Azure DevOps"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4409471091": {
+    "skills": [
+      "Databricks",
+      "Azure Data Factory",
+      "PySpark",
+      "Python",
+      "Databricks SQL",
+      "Delta Lake",
+      "Iceberg",
+      "Azure",
+      "GitHub Copilot"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406963300": {
+    "skills": [
+      "SQL",
+      "Python",
+      "GCP",
+      "BigQuery",
+      "Cloud Storage",
+      "Dataflow",
+      "AWS",
+      "S3",
+      "Redshift",
+      "Glue",
+      "Lambda",
+      "Airflow",
+      "Looker Studio",
+      "Tableau",
+      "Power BI",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4399164302": {
+    "skills": [
+      "Microsoft"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4408911308": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Java",
+      "Git"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 1
+  },
+  "4200288919": {
+    "skills": [
+      "Azure",
+      "AWS",
+      "GCP",
+      "Databricks",
+      "SQL Server",
+      "Snowflake",
+      "BigQuery",
+      "Apache Spark",
+      "Go",
+      "Java",
+      "Python",
+      "Scala",
+      "Terraform",
+      "CDK",
+      "Ansible",
+      "Kafka",
+      "Pulsar",
+      "SQL",
+      "NoSQL",
+      "Delta Lake",
+      "Unity Catalog",
+      "Delta Sharing",
+      "DLT",
+      "Power BI",
+      "Tableau",
+      "QuickSight"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4387677137": {
+    "skills": [
+      "Databricks",
+      "PySpark",
+      "Python",
+      "Azure"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4408654410": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "salary_min": 80000,
+    "salary_max": 150000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4402477906": {
+    "skills": [
+      "SQL",
+      "Python",
+      "AWS",
+      "ETL"
+    ],
+    "salary_min": 58000,
+    "salary_max": 76000,
+    "currency": "USD",
+    "yoe_min": 0
+  },
+  "4408347118": {
+    "skills": [
+      "Python",
+      "R",
+      "Tableau",
+      "Power BI",
+      "ArcGIS"
+    ],
+    "salary_min": 77600,
+    "salary_max": 176000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4405161839": {
+    "skills": [
+      "SQL",
+      "Python",
+      "R",
+      "Tableau",
+      "Looker",
+      "Power BI",
+      "Google Data Studio",
+      "Google Analytics",
+      "Mixpanel",
+      "Amplitude",
+      "BigQuery",
+      "Redshift",
+      "Snowflake"
+    ],
+    "salary_min": 54000,
+    "salary_max": 67000,
+    "currency": "EUR",
+    "yoe_min": 3
+  },
+  "4352244864": {
+    "skills": [
+      "Python",
+      "SQL",
+      "PySpark",
+      "Databricks",
+      "Azure",
+      "AWS",
+      "DevOps",
+      "CI/CD"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4404435255": {
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Glue",
+      "S3",
+      "Athena",
+      "Lambda",
+      "Step Functions",
+      "Snowflake",
+      "Kafka",
+      "Kinesis",
+      "Airflow",
+      "Terraform",
+      "CI/CD",
+      "DataHub",
+      "Atlan"
+    ],
+    "salary_min": 215000,
+    "salary_max": 300000,
+    "currency": "USD",
+    "yoe_min": 6
+  },
+  "4395033823": {
+    "skills": [
+      "Azure Databricks",
+      "PySpark",
+      "Spark SQL",
+      "Delta Lake",
+      "SQL Server",
+      "Azure Data Factory",
+      "SQL",
+      "Power BI",
+      "Azure DevOps"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4268575277": {
+    "skills": [
+      "Azure",
+      "Azure Databricks",
+      "Azure Data Factory",
+      "Azure Synapse",
+      "PySpark",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406960329": {
+    "skills": [
+      "SQL",
+      "Python",
+      "GCP",
+      "BigQuery",
+      "Cloud Storage",
+      "Dataflow",
+      "AWS",
+      "S3",
+      "Redshift",
+      "Glue",
+      "Lambda",
+      "Airflow",
+      "Looker Studio",
+      "Tableau",
+      "Power BI",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4402482193": {
+    "skills": [
+      "Python",
+      "SQL",
+      "LangChain",
+      "LangGraph",
+      "Microsoft Fabric",
+      "Power BI"
+    ],
+    "salary_min": 165000,
+    "salary_max": 205000,
+    "currency": "USD",
+    "yoe_min": 5
+  },
+  "4399262839": {
+    "skills": [
+      "AWS",
+      "Python",
+      "SQL",
+      "Airflow",
+      "ETL",
+      "ELT",
+      "Data Warehousing",
+      "Redshift",
+      "Snowflake"
+    ],
+    "salary_min": 90000,
+    "salary_max": 100000,
+    "currency": "GBP",
+    "yoe_min": null
+  },
+  "4340773769": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Scala",
+      "Hadoop",
+      "Hive",
+      "Spark",
+      "HBase",
+      "EMR",
+      "AWS",
+      "Redshift",
+      "S3",
+      "Glue",
+      "Kinesis",
+      "Firehose",
+      "Lambda"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4405416717": {
+    "skills": [
+      "Dagster",
+      "Airflow",
+      "dbt",
+      "Snowflake",
+      "AWS",
+      "Python",
+      "Docker"
+    ],
+    "salary_min": 190576,
+    "salary_max": null,
+    "currency": "USD",
+    "yoe_min": 6
+  },
+  "4378210059": {
+    "skills": [
+      "Snowflake",
+      "Python",
+      "dbt",
+      "Redshift",
+      "Postgres",
+      "CI/CD",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4404516645": {
+    "skills": [
+      "Python",
+      "APIs",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Django",
+      "Linux",
+      "Nginx",
+      "Gunicorn",
+      "Figma"
+    ],
+    "salary_min": 14560,
+    "salary_max": 18720,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4377418357": {
+    "skills": [
+      "Azure Databricks",
+      "Apache Spark",
+      "Snowflake",
+      "Data Governance",
+      "Unity Catalog",
+      "dBT",
+      "Microsoft Purview",
+      "Kafka",
+      "SQL",
+      "Python",
+      "PySpark",
+      "Spark SQL",
+      "Delta Lake",
+      "Azure Data Factory",
+      "Azure Synapse",
+      "Microsoft Fabric",
+      "Event Hubs",
+      "Terraform",
+      "Bicep",
+      "Docker"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 10
+  },
+  "4405525158": {
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "GKE",
+      "Kubernetes",
+      "Pandas",
+      "PySpark",
+      "Docker",
+      "SQL",
+      "BigQuery",
+      "Airflow",
+      "Cloud Composer",
+      "Kafka",
+      "Pub-Sub",
+      "Prometheus",
+      "Grafana",
+      "GCP"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4403510250": {
+    "skills": [
+      "Amazon Redshift",
+      "S3",
+      "SQL",
+      "Power BI",
+      "DAX",
+      "ELT",
+      "ETL"
+    ],
+    "salary_min": 55000,
+    "salary_max": 60000,
+    "currency": "GBP",
+    "yoe_min": 3
+  },
+  "4376830098": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4408935527": {
+    "skills": [
+      "Google Cloud Platform",
+      "GCP"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4403691769": {
+    "skills": [
+      "Azure",
+      "Microsoft Azure",
+      "Azure Data Factory",
+      "ADF",
+      "Azure Data Lake Storage",
+      "ADLS",
+      "Snowflake",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4409337891": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Azure",
+      "Databricks",
+      "PySpark",
+      "GitHub",
+      "PowerBI",
+      "Airflow",
+      "Fabric"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4388244400": {
+    "skills": [
+      "Databricks",
+      "Delta Lake",
+      "PySpark",
+      "Spark SQL",
+      "Python",
+      "SQL",
+      "REST APIs",
+      "Git",
+      "CI/CD"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4192408102": {
+    "skills": [
+      "Apache NiFi",
+      "SQL",
+      "NoSQL",
+      "AWS",
+      "Azure",
+      "Heroku",
+      "Git",
+      "REST API",
+      "HTTP",
+      "Salesforce"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4314071834": {
+    "skills": [
+      "Informatica PowerCenter",
+      "SQL",
+      "Python",
+      "MFT",
+      "APIs",
+      "AWS S3",
+      "Tableau"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4406964269": {
+    "skills": [
+      "SQL",
+      "Python",
+      "GCP",
+      "BigQuery",
+      "Cloud Storage",
+      "Dataflow",
+      "AWS",
+      "S3",
+      "Redshift",
+      "Glue",
+      "Lambda",
+      "Airflow",
+      "Looker Studio",
+      "Tableau",
+      "Power BI",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4407211449": {
+    "skills": [
+      "GCP",
+      "BigQuery",
+      "SQL",
+      "Python",
+      "data pipelines",
+      "event-driven systems",
+      "event-streaming",
+      "workflow automation"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4374287483": {
+    "skills": [
+      "Python",
+      "PySpark",
+      "Spark",
+      "Databricks",
+      "Delta Lake",
+      "SQL",
+      "Azure Data Factory",
+      "Azure Pipelines",
+      "Azure DevOps",
+      "Git",
+      "GitHub Actions"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 4
+  },
+  "4367653558": {
+    "skills": [
+      "AWS Glue",
+      "Python",
+      "Snowflake",
+      "S3",
+      "Redshift",
+      "Databricks"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 10
+  },
+  "4382060292": {
+    "skills": [
+      "SQL",
+      "T-SQL",
+      "SSIS",
+      "AWS Glue",
+      "AWS",
+      "Python",
+      "Spark",
+      "data visualization"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4404564761": {
+    "skills": [
+      "Azure",
+      "AWS",
+      "GCP",
+      "Databricks",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4398194395": {
+    "skills": [
+      "Python",
+      "PySpark",
+      "Spark",
+      "Kafka",
+      "Airflow",
+      "AWS",
+      "Iceberg",
+      "Postgres",
+      "Kubernetes",
+      "Spark Streaming",
+      "SQS",
+      "Pydantic",
+      "Node",
+      "TypeScript"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 6
+  },
+  "4390662631": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Bash",
+      "Shell scripting",
+      "Big Query",
+      "Airflow",
+      "Google Cloud Platform",
+      "Azure",
+      "ETL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4409064253": {
+    "skills": [
+      "Python",
+      "SQL",
+      "DBT",
+      "Postgres",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4399435698": {
+    "skills": [
+      "Snowflake",
+      "Airflow",
+      "Fivetran",
+      "SQL",
+      "Python"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4399983216": {
+    "skills": [
+      "Azure Databricks",
+      "PySpark",
+      "Spark SQL",
+      "Delta Lake",
+      "SQL Server",
+      "Azure Data Factory",
+      "SQL",
+      "Power BI",
+      "Azure DevOps"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4399664000": {
+    "skills": [
+      "Python",
+      "Spark",
+      "Databricks"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 6
+  },
+  "4408646435": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "PostgreSQL",
+      "MySQL"
+    ],
+    "salary_min": 80000,
+    "salary_max": 150000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4395996277": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4374653330": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406937202": {
+    "skills": [
+      "ADF",
+      "Azure SQL",
+      "dbt Core",
+      "SQL",
+      "Python",
+      "APIs",
+      "Azure Service Bus",
+      "Azure Functions",
+      "Durable Functions",
+      "Logic Apps"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4387196781": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4392995708": {
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4393002314": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Snowflake",
+      "Big Query",
+      "Airflow",
+      "dbt",
+      "AWS",
+      "AWS Batch",
+      "ECR",
+      "Lambda",
+      "Tableau",
+      "Google Analytics",
+      "ETL",
+      "ELT",
+      "CI/CD",
+      "API",
+      "Rivery",
+      "Jira"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4410781069": {
+    "skills": [
+      "Python",
+      "SQL",
+      "DBT",
+      "Postgres",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4410288541": {
+    "skills": [
+      "SQL",
+      "Redshift",
+      "PostgreSQL",
+      "AWS",
+      "Airflow",
+      "Kafka Connect",
+      "Python",
+      "Power BI",
+      "Looker",
+      "Qlik Sense"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4403429754": {
+    "skills": [
+      "SQL",
+      "Java",
+      "ETL",
+      "Web Services"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4360592792": {
+    "skills": [
+      "Celonis",
+      "SQL",
+      "Python"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4399902466": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "PostgreSQL",
+      "Power BI",
+      "Git",
+      "Airflow",
+      "LLM"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4410749171": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405158929": {
+    "skills": [
+      "SQL",
+      "Python",
+      "R",
+      "Tableau",
+      "Looker",
+      "Power BI",
+      "Google Data Studio",
+      "Google Analytics",
+      "Mixpanel",
+      "Amplitude",
+      "BigQuery",
+      "Redshift",
+      "Snowflake"
+    ],
+    "salary_min": 54000,
+    "salary_max": 67000,
+    "currency": "EUR",
+    "yoe_min": 3
+  },
+  "4360516594": {
+    "skills": [
+      "SQL",
+      "Power BI",
+      "Azure Data Factory",
+      "Azure Synapse Analytics",
+      "Azure Data Lake",
+      "Python",
+      "PySpark",
+      "Salesforce",
+      "Quickbase",
+      "Kimble",
+      "Kantata"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4406921547": {
+    "skills": [
+      "BigQuery",
+      "GCP",
+      "AWS",
+      "Azure",
+      "SQL",
+      "Python",
+      "Infrastructure as Code",
+      "Kafka"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": "JPY",
+    "yoe_min": null
+  },
+  "4406947630": {
+    "skills": [
+      "SQL",
+      "Python",
+      "DBT",
+      "Snowflake",
+      "Airflow",
+      "Airbyte"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4384342892": {
+    "skills": [
+      "SQL",
+      "NoSQL",
+      "Apache Spark",
+      "Hadoop",
+      "Python",
+      "Java",
+      "Scala",
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "Redshift",
+      "BigQuery",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4399973366": {
+    "skills": [
+      "Python",
+      "PySpark",
+      "Databricks"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4399993033": {
+    "skills": [
+      "Azure Databricks",
+      "PySpark",
+      "Spark SQL",
+      "Delta Lake",
+      "SQL Server",
+      "Azure Data Factory",
+      "SQL",
+      "Power BI",
+      "Azure DevOps"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4269646497": {
+    "skills": [
+      "SQL",
+      "Qpark",
+      "Airflow",
+      "ETL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405256729": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "dbt",
+      "Airflow",
+      "Snowflake",
+      "Kafka",
+      "Databricks",
+      "AWS",
+      "MLOps",
+      "Sigma",
+      "Looker",
+      "Tableau"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4399773711": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": 80000,
+    "currency": "GBP",
+    "yoe_min": null
+  },
+  "4384397842": {
+    "skills": [
+      "Azure",
+      "Databricks"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4407213544": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Azure",
+      "Machine Learning",
+      "Time-series data modeling",
+      "Anomaly detection",
+      "Data pipelines",
+      "AI/ML models"
+    ],
+    "salary_min": 107250,
+    "salary_max": 126889,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4401922771": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Spark",
+      "ETL",
+      "ELT",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Airflow",
+      "Kafka",
+      "Denodo",
+      "Dremio"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4406551044": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Azure",
+      "Databricks",
+      "PySpark"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4395213709": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4409401639": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Databricks",
+      "Snowflake",
+      "Microsoft Fabric",
+      "Azure",
+      "PySpark",
+      "Azure Data Factory",
+      "CI/CD"
+    ],
+    "salary_min": 150000,
+    "salary_max": 200000,
+    "currency": "USD",
+    "yoe_min": 4
+  },
+  "4406951474": {
+    "skills": [
+      "SQL",
+      "Python",
+      "DBT",
+      "Snowflake",
+      "Airflow",
+      "Airbyte"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4408174611": {
+    "skills": [
+      "Spark",
+      "Scala",
+      "Python",
+      "SQL",
+      "AWS",
+      "S3",
+      "Glue",
+      "Athena",
+      "EMR",
+      "EC2",
+      "Lambda",
+      "ETL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4406609532": {
+    "skills": [
+      "SQL",
+      "Python",
+      "R",
+      "Tableau",
+      "Looker",
+      "Power BI",
+      "Google Data Studio",
+      "Google Analytics",
+      "Mixpanel",
+      "Amplitude",
+      "BigQuery",
+      "Redshift",
+      "Snowflake"
+    ],
+    "salary_min": 54000,
+    "salary_max": 67000,
+    "currency": "EUR",
+    "yoe_min": 3
+  },
+  "4392755999": {
+    "skills": [
+      "Azure Databricks",
+      "Data Factory"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 4
+  },
+  "4403603542": {
+    "skills": [
+      "Azure",
+      "Databricks",
+      "Snowflake",
+      "SAP",
+      "SaaS"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4386671774": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4394316493": {
+    "skills": [
+      "Neo4j",
+      "AWS Neptune",
+      "TigerGraph",
+      "Cypher",
+      "Gremlin",
+      "Senzing",
+      "Quantexa",
+      "GraphQL",
+      "REST APIs",
+      "Python",
+      "Java",
+      "Go",
+      "Rust",
+      "Spark",
+      "Flink",
+      "Kafka",
+      "Kinesis",
+      "Airflow",
+      "Snowflake",
+      "Redshift",
+      "BigQuery",
+      "Databricks",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4401432796": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Apache Airflow"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4406699331": {
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Redshift",
+      "Lambda",
+      "Glue",
+      "Airflow",
+      "Airbyte",
+      "dbt",
+      "Kafka",
+      "Kinesis",
+      "PostgreSQL",
+      "MongoDB",
+      "DynamoDB"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405522362": {
+    "skills": [
+      "SQL",
+      "Python",
+      "AWS",
+      "S3",
+      "RDS",
+      "Lambda",
+      "Terraform",
+      "Tableau",
+      "Power BI"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4397280265": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Azure Cloud",
+      "Microsoft Data Lake",
+      "Azure Fabric"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4405371965": {
+    "skills": [
+      "PySpark",
+      "DBT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405913349": {
+    "skills": [
+      "Node.js",
+      "Python",
+      "Java",
+      "PHP",
+      "Redis",
+      "Google Cloud Platform",
+      "GCP",
+      "Google Cloud Storage",
+      "GCS",
+      "Kafka",
+      "Docker",
+      "Kubernetes",
+      "Stackdriver",
+      "Prometheus",
+      "Grafana",
+      "Clickhouse",
+      "BigQuery",
+      "BigTable",
+      "ETL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 1
+  },
+  "4399775689": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": 80000,
+    "currency": "GBP",
+    "yoe_min": null
+  },
+  "4401030765": {
+    "skills": [
+      "HDFS",
+      "S3",
+      "Hbase",
+      "Cassandra",
+      "Hadoop",
+      "Spark",
+      "Hive",
+      "Oozie",
+      "Airflow",
+      "MapR",
+      "Cloudera",
+      "Hortonworks",
+      "AWS EMR",
+      "Azure HDInsights",
+      "Qubole",
+      "Kafka",
+      "Nodejs",
+      "Java",
+      "Python"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4408922807": {
+    "skills": [
+      "Palantir Foundry",
+      "Python",
+      "PySpark",
+      "SQL",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Parquet",
+      "Delta",
+      "Iceberg",
+      "Git",
+      "CI/CD",
+      "Workshop",
+      "Quiver",
+      "Contour"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4409431121": {
+    "skills": [
+      "Python",
+      "Databricks",
+      "Palantir Foundry",
+      "Tableau",
+      "Power BI",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4392436032": {
+    "skills": [
+      "GCP"
+    ],
+    "salary_min": 120000,
+    "salary_max": 150000,
+    "currency": "CAD",
+    "yoe_min": null
+  },
+  "4388102905": {
+    "skills": [
+      "Python",
+      "Airflow",
+      "Kubernetes",
+      "AWS",
+      "Terraform",
+      "PostgreSQL",
+      "MongoDB",
+      "Snowflake",
+      "Clickhouse",
+      "Kafka",
+      "SQS",
+      "Argo",
+      "cdk8s",
+      "OpenTelemetry",
+      "Datadog",
+      "Spacelift",
+      "CircleCI",
+      "GitHub Actions",
+      "TypeScript",
+      "Go"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406962309": {
+    "skills": [
+      "SQL",
+      "Python",
+      "GCP",
+      "BigQuery",
+      "Cloud Storage",
+      "Dataflow",
+      "AWS",
+      "S3",
+      "Redshift",
+      "Glue",
+      "Lambda",
+      "Airflow",
+      "Looker Studio",
+      "Tableau",
+      "Power BI",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4399808711": {
+    "skills": [
+      "AWS",
+      "Redshift",
+      "Glue",
+      "EMR",
+      "S3",
+      "Azure",
+      "Synapse",
+      "Data Factory",
+      "ADLS",
+      "GCP",
+      "BigQuery",
+      "Dataflow",
+      "GCS",
+      "SQL",
+      "Python",
+      "Scala",
+      "Spark",
+      "Airflow",
+      "DBT",
+      "Luigi",
+      "Kafka",
+      "Kinesis",
+      "Pub/Sub",
+      "PostgreSQL",
+      "Oracle",
+      "SQL Server",
+      "MongoDB",
+      "Cassandra",
+      "DynamoDB",
+      "Terraform",
+      "CloudFormation",
+      "Databricks",
+      "Delta Lake",
+      "GoldenGate",
+      "Debezium",
+      "Oracle Cloud"
+    ],
+    "salary_min": 76000,
+    "salary_max": 134000,
+    "currency": "USD",
+    "yoe_min": 5
+  },
+  "4394304953": {
+    "skills": [
+      "Neo4j",
+      "AWS Neptune",
+      "TigerGraph",
+      "Cypher",
+      "Gremlin",
+      "Senzing",
+      "Quantexa",
+      "GraphQL",
+      "REST APIs",
+      "Python",
+      "Java",
+      "Go",
+      "Rust",
+      "Spark",
+      "Flink",
+      "Kafka",
+      "Kinesis",
+      "Airflow",
+      "Snowflake",
+      "Redshift",
+      "BigQuery",
+      "Databricks",
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4407621830": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406950577": {
+    "skills": [
+      "SQL",
+      "Python",
+      "DBT",
+      "Snowflake",
+      "Airflow",
+      "Airbyte"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4400555421": {
+    "skills": [
+      "Snowflake",
+      "dbt",
+      "SQL",
+      "Python",
+      "Monte Carlo",
+      "Elementary"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4406564274": {
+    "skills": [
+      "Snowflake",
+      "ETL",
+      "ELT",
+      "SAP",
+      "Flask",
+      "FastAPI",
+      "Python",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4404580345": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Power BI",
+      "Tableau"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4410019947": {
+    "skills": [
+      "SQL",
+      "Python",
+      "PySpark",
+      "Databricks",
+      "ETL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4391645657": {
+    "skills": [
+      "SQL",
+      "Python",
+      "R",
+      "Matlab",
+      "C",
+      "C++",
+      "Java",
+      "Hadoop",
+      "Hive",
+      "Map Reduce",
+      "Teradata",
+      "QSTK"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4398144475": {
+    "skills": [
+      "Apache Spark",
+      "Databricks",
+      "CI/CD"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4401989180": {
+    "skills": [
+      "Python",
+      "Airflow",
+      "dbt",
+      "AWS",
+      "Snowflake",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4405267028": {
+    "skills": [
+      "Databricks",
+      "Apache Spark",
+      "Delta Lake",
+      "Unity Catalog"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4407935186": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "dbt",
+      "Dagster",
+      "Airflow",
+      "AWS"
+    ],
+    "salary_min": 85000,
+    "salary_max": 100000,
+    "currency": "GBP",
+    "yoe_min": null
+  },
+  "4394237906": {
+    "skills": [
+      "Python",
+      "Databricks",
+      "MLflow",
+      "Spark",
+      "Hadoop",
+      "AWS",
+      "Azure",
+      "GCP"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4403659037": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Apache Airflow"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4406478281": {
+    "skills": [
+      "Spark",
+      "Scala",
+      "Python",
+      "SQL",
+      "AWS",
+      "S3",
+      "Glue",
+      "Athena",
+      "EMR",
+      "EC2",
+      "Lambda"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4399782674": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": 80000,
+    "currency": "GBP",
+    "yoe_min": null
+  },
+  "4407434265": {
+    "skills": [
+      "Databricks",
+      "Spark SQL",
+      "DBT",
+      "DLT",
+      "Git",
+      "CI/CD"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4354079118": {
+    "skills": [
+      "SQL",
+      "Python",
+      "AWS",
+      "Big Data"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4364371982": {
+    "skills": [
+      "Python",
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "ETL",
+      "AWS",
+      "Azure",
+      "Google Cloud Platform"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4407494565": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4382115540": {
+    "skills": [
+      "Databricks",
+      "Delta Lake",
+      "Delta Live Tables",
+      "dbt",
+      "Databricks SQL",
+      "Databricks Feature Store",
+      "MLflow",
+      "Elasticsearch",
+      "Apache Kafka",
+      "Unity Catalog"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4307092223": {
+    "skills": [
+      "SQL",
+      "ETL",
+      "SSIS",
+      "Informatica",
+      "Talend",
+      "Vena Data Modeler",
+      "Vena",
+      "Anaplan",
+      "Adaptive",
+      "Pigment",
+      "NetSuite",
+      "Sage Intacct",
+      "Dynamics",
+      "Deltek",
+      "QuickBooks",
+      "APIs",
+      "JSON",
+      "XML",
+      "Excel"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 4
+  },
+  "4401435622": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Apache Airflow"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4406939744": {
+    "skills": [
+      "SQL",
+      "Python",
+      "DBT",
+      "Snowflake",
+      "Airflow",
+      "Airbyte"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4409721336": {
+    "skills": [
+      "MS Office Suite",
+      "data analysis platforms",
+      "CRM systems"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4408444086": {
+    "skills": [
+      "SQL Server",
+      "SSIS",
+      "Python",
+      "C#",
+      "Databricks",
+      "ETL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4410727165": {
+    "skills": [
+      "AWS",
+      "Python",
+      "R",
+      "Apache Spark",
+      "S3",
+      "AWS Glue",
+      "Athena",
+      "Sagemaker",
+      "Git",
+      "Hadoop",
+      "Hive",
+      "Pig",
+      "Oozie",
+      "Airflow"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4262640942": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4399784668": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": 80000,
+    "currency": "GBP",
+    "yoe_min": null
+  },
+  "4406459123": {
+    "skills": [
+      "Snowflake",
+      "SQL",
+      "Python",
+      "dbt",
+      "Airflow",
+      "Dagster",
+      "Prefect",
+      "Snowpark",
+      "AWS",
+      "Azure",
+      "GCP",
+      "Tableau",
+      "Looker",
+      "Superset",
+      "Metabase"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4406934896": {
+    "skills": [
+      "SQL",
+      "Python",
+      "DBT",
+      "Snowflake",
+      "Airflow",
+      "Airbyte"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4401467103": {
+    "skills": [
+      "Snowflake",
+      "Colibra",
+      "AWS",
+      "Glue",
+      "Athena",
+      "Redshift"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4386669366": {
+    "skills": [
+      "Apache Spark",
+      "Scala",
+      "PySpark",
+      "Databricks",
+      "SQL",
+      "Snowflake",
+      "Delta Lake",
+      "Kafka",
+      "Airflow",
+      "Terraform"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4400863077": {
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Amazon S3",
+      "AWS Glue",
+      "AWS Lambda",
+      "Amazon EventBridge",
+      "AWS Step Functions",
+      "AWS Glue Data Catalog",
+      "Amazon Athena",
+      "Git"
+    ],
+    "salary_min": 1440,
+    "salary_max": 2400,
+    "currency": "EUR",
+    "yoe_min": 5
+  },
+  "4408959359": {
+    "skills": [
+      "SQL",
+      "dbt",
+      "Airflow",
+      "Snowflake",
+      "BigQuery",
+      "Databricks",
+      "Fivetran"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 4
+  },
+  "4403680525": {
+    "skills": [
+      "Python",
+      "SQL",
+      "NoSQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4403639999": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Apache Airflow"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4405869705": {
+    "skills": [
+      "SQL",
+      "Informatica",
+      "AWS",
+      "AWS CLI",
+      "CloudBees Jenkins",
+      "Jira",
+      "Confluence",
+      "GitLab",
+      "PostgreSQL",
+      "Oracle",
+      "SQL Server",
+      "Tableau",
+      "TOAD",
+      "Linux"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4406944059": {
+    "skills": [
+      "Python",
+      "SQL",
+      "DuckDB",
+      "Polars",
+      "Pandas",
+      "PyArrow",
+      "Parquet",
+      "vector databases",
+      "RAG",
+      "LLM"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4401952681": {
+    "skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "ELT",
+      "Azure Data Factory",
+      "Azure SQL",
+      "Blob Storage",
+      "Azure Functions",
+      "Databricks",
+      "Snowflake",
+      "Spark",
+      "Dask",
+      "Power BI",
+      "PostgreSQL",
+      "SQL Server",
+      "APIs",
+      "LLM",
+      "RAG"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4401034563": {
+    "skills": [
+      "HDFS",
+      "S3",
+      "Hbase",
+      "Cassandra",
+      "Hadoop",
+      "Spark",
+      "Hive",
+      "Oozie",
+      "Airflow",
+      "MapR",
+      "Cloudera",
+      "Hortonworks",
+      "AWS EMR",
+      "Azure HDInsights",
+      "Qubole",
+      "Kafka",
+      "Nodejs",
+      "Java",
+      "Python"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 2
+  },
+  "4406979229": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Docker",
+      "Kubernetes",
+      "Argo Workflows",
+      "GitHub Actions",
+      "Java",
+      "ANTLR4"
+    ],
+    "salary_min": null,
+    "salary_max": 75000,
+    "currency": "GBP",
+    "yoe_min": null
+  },
+  "4405062299": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Dagster",
+      "Airflow",
+      "Prefect",
+      "Flyte",
+      "BigQuery",
+      "Snowflake",
+      "Redshift",
+      "ML",
+      "Git",
+      "Feast",
+      "Tecton",
+      "Vertex AI Feature Store",
+      "LLMs",
+      "NLP"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4404957136": {
+    "skills": [
+      "dbt",
+      "BigQuery"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4381126908": {
+    "skills": [
+      "Python",
+      "Snowflake",
+      "AWS",
+      "S3",
+      "RDS",
+      "Glacier",
+      "DynamoDB",
+      "Postgres",
+      "Airflow",
+      "dbt",
+      "Fivetran",
+      "Looker",
+      "Tableau",
+      "Atlan",
+      "LLMs",
+      "Claude"
+    ],
+    "salary_min": 115000,
+    "salary_max": 129000,
+    "currency": "USD",
+    "yoe_min": null
+  },
+  "4384354289": {
+    "skills": [
+      "SQL",
+      "NoSQL",
+      "Apache Spark",
+      "Hadoop",
+      "Python",
+      "Java",
+      "Scala",
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "Redshift",
+      "BigQuery",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4408111573": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4358280693": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4370383323": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4409408410": {
+    "skills": [
+      "Python",
+      "TypeScript",
+      "SQL",
+      "BigQuery",
+      "Snowflake",
+      "GCP"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4410210537": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4364321867": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "dbt",
+      "Azure Data Factory",
+      "Synapse",
+      "Databricks",
+      "AWS Glue",
+      "Redshift",
+      "S3",
+      "Lambda",
+      "BigQuery",
+      "Dataflow",
+      "Kafka",
+      "Event Hubs",
+      "Airflow",
+      "GitHub Actions",
+      "Azure DevOps",
+      "Terraform",
+      "Bicep",
+      "CloudFormation"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4407766219": {
+    "skills": [
+      "Python",
+      "Spark SQL",
+      "Airflow",
+      "AWS"
+    ],
+    "salary_min": 180000,
+    "salary_max": 220000,
+    "currency": "USD",
+    "yoe_min": 6
+  },
+  "4410285566": {
+    "skills": [
+      "dbt",
+      "BigQuery",
+      "SQL",
+      "Claude Code",
+      "Claude Cowork",
+      "Hex AI"
+    ],
+    "salary_min": 75000,
+    "salary_max": 92500,
+    "currency": "USD",
+    "yoe_min": 4
+  },
+  "4409401719": {
+    "skills": [
+      "Python",
+      "TypeScript",
+      "SQL",
+      "BigQuery",
+      "Snowflake",
+      "GCP"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 3
+  },
+  "4399741934": {
+    "skills": [
+      "Azure Data Lake",
+      "Enterprise Data Lake",
+      "Business Intelligence",
+      "Advanced Analytics",
+      "Realtime Streaming"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4410061488": {
+    "skills": [
+      "dbt"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4406087550": {
+    "skills": [
+      "Databricks",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4401970435": {
+    "skills": [
+      "Javascript",
+      "R"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4397950194": {
+    "skills": [
+      "Snowflake",
+      "ETL",
+      "ELT",
+      "Python",
+      "Matillion",
+      "SQL"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 6
+  },
+  "4402116563": {
+    "skills": [
+      "AWS",
+      "Snowflake",
+      "Python",
+      "MongoDB",
+      "Teradata",
+      "Informatica",
+      "ETL",
+      "ELT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 8
+  },
+  "4401697156": {
+    "skills": [
+      "dbt",
+      "Snowflake",
+      "SQL",
+      "Oracle",
+      "Git",
+      "VS Code",
+      "CI/CD",
+      "AWS Glue",
+      "AWS Lambda",
+      "AWS Step Functions"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4399761920": {
+    "skills": [],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4401991124": {
+    "skills": [
+      "Azure Databricks",
+      "Salesforce",
+      "SQL Server",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405556090": {
+    "skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "ELT",
+      "Azure",
+      "AWS",
+      "Airflow",
+      "Spark",
+      "Pandas",
+      "PowerBI",
+      "Git",
+      "Github",
+      "Linux"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4400588110": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "Prefect",
+      "dbt",
+      "Playwright",
+      "Selenium",
+      "BeautifulSoup",
+      "Postgres",
+      "MongoDB",
+      "ElasticSearch",
+      "BigQuery",
+      "CI/CD",
+      "Git",
+      "Docker",
+      "GCP",
+      "AWS",
+      "Kubernetes"
+    ],
+    "salary_min": 180000,
+    "salary_max": 200000,
+    "currency": "USD",
+    "yoe_min": 5
+  },
+  "4410224493": {
+    "skills": [
+      "Azure",
+      "SQL",
+      "ADLS",
+      "Databricks",
+      "ADF",
+      "Synapse",
+      "SSIS",
+      "Python",
+      "Java",
+      "C++",
+      "Scala",
+      "PowerBI",
+      "PowerApps",
+      "PowerAutomate",
+      "Azure DevOps",
+      "GitHub Actions",
+      "Stream Analytics",
+      "SonarQube",
+      "PyTest"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4405552114": {
+    "skills": [
+      "Python",
+      "SQL",
+      "ETL",
+      "ELT",
+      "Azure",
+      "AWS",
+      "Airflow",
+      "Spark",
+      "Pandas",
+      "PowerBI",
+      "Git",
+      "Github",
+      "Linux"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 5
+  },
+  "4406583960": {
+    "skills": [
+      "SQL",
+      "Python",
+      "Spark",
+      "Databricks",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 6
+  },
+  "4401710767": {
+    "skills": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "ADF",
+      "Databricks",
+      "Kubernetes",
+      "Snowflake",
+      "Oracle",
+      "Kafka",
+      "Event Hubs",
+      "Azure",
+      "RAG",
+      "Vector databases"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4363680567": {
+    "skills": [
+      "Spark"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4405058939": {
+    "skills": [
+      "Python",
+      "SQL",
+      "MySQL",
+      "MariaDB",
+      "PostgreSQL",
+      "AWS",
+      "RDS",
+      "S3",
+      "CloudWatch",
+      "Lambda",
+      "DBT"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  },
+  "4383420630": {
+    "skills": [
+      "SQL",
+      "SQL Server",
+      "Oracle",
+      "Azure Synapse",
+      "Informatica",
+      "Tableau",
+      "SAS",
+      "Python",
+      "PowerShell",
+      "Shell",
+      "SSIS",
+      "Airflow",
+      "AWS",
+      "Azure",
+      "Snowflake"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": 7
+  },
+  "4397287076": {
+    "skills": [
+      "Google Cloud Platform",
+      "BigQuery",
+      "Cloud Composer",
+      "Airflow",
+      "Compute Engine",
+      "Monitoring",
+      "Python",
+      "SQL",
+      "DBT",
+      "Git",
+      "Kestra",
+      "Dagster",
+      "APIs"
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "currency": null,
+    "yoe_min": null
+  }
+}
